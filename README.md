@@ -1,5 +1,7 @@
 # zfm
 
+> **Status: Pre-alpha** — masih tahap pengembangan awal, fitur dan perilaku bisa berubah.
+
 File manager GUI untuk Linux, ditulis pakai **Zig** + GTK4 (C shim tipis untuk binding GTK, logika file system dan state di Zig). Tema night zen, native Wayland.
 
 ## Build & Install
